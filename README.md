@@ -1,4 +1,4 @@
-# Count-View Policy Selection (CVPS)
+# Count-View Policy Selection
 
 This repository contains the implementation and experiments for **Certain Risk-Constrained Policy Selection from Count Views**. Given published positive counts and a set of alert policies, the evaluator asks whether one policy meets its risk limits and stays within the regret budget in every compatible labeling. A rival can refute it only when the same labeling both admits the rival and gives it a sufficiently large lead. Each refutation lists the positive rows of that labeling by their original IDs.
 
